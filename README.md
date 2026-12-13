@@ -15,16 +15,16 @@
 
 | 구분 | 사용 기술 |
 | :--- | :--- |
-| **Cloud** | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square"/> <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square"/> <img src="https://img.shields.io/badge/OCI-C74634?style=flat-square"/> <img src="https://img.shields.io/badge/Cafe24-254BCD?style=flat-square"/> |
+| **Cloud** | <img src="assets/badges/aws.svg"/> <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white"/> <img src="assets/badges/oci.svg"/> <img src="assets/badges/cafe24.svg"/> |
 | **OS** | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/> |
 | **Infrastructure as Code** | <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/> <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white"/> <img src="https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white"/> |
 | **Container** | <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/> |
 | **CI CD and GitOps** | <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white"/> <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/> |
 | **Observability** | <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/Node_Exporter-E6522C?style=flat-square&logo=prometheus&logoColor=white"/> |
 | **FinOps and Security** | <img src="https://img.shields.io/badge/KRR-2496ED?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Infracost-0D1117?style=flat-square&logo=infracost&logoColor=white"/> <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white"/> |
-| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Valkey-123678?style=flat-square"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white"/> |
+| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="assets/badges/valkey.svg"/> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/> |
 | **Language** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white"/> <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white"/> |
-| **AI Tools** | <img src="https://img.shields.io/badge/Codex-412991?style=flat-square"/> <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square"/> |
+| **AI Tools** | <img src="assets/badges/codex.svg"/> <img src="assets/badges/antigravity.svg"/> |
 
 ## 주요 프로젝트
 
@@ -86,7 +86,6 @@
 | 구분 | 내용 | 시기 |
 | :--- | :--- | :--- |
 | 자격 | 정보처리기사 | 2026.06 |
-| 어학 | TOEIC Speaking 130점 IM3 | 2026.11 |
 | 수상 | AI 데이터 크리에이터 캠프 대학부 장려상, 과학기술정보통신부와 한국지능정보사회진흥원 주관 | 2026 |
 | 수상 | 한성대학교 SW중심대학 페스티벌 장려상 | 2025.11 |
 | 교육 | kt cloud 클라우드 인프라 과정 3회차 수료 | 2026.03 ~ 2026.10 |
