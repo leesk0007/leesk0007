@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:1f6feb&height=190&section=header&text=Lee%20Seonggyu&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Infrastructure%20%26%20DevOps%20Engineer&descAlignY=56&descSize=16" width="100%" alt="Lee Seonggyu, Cloud Infrastructure and DevOps Engineer" />
+<img src="assets/banner.svg" width="100%" alt="Lee Seonggyu, Cloud Infrastructure and DevOps Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=58A6FF&vCenter=true&width=620&lines=AWS+EKS+%7C+Terraform+%7C+Argo+CD;GitOps+%7C+Observability+%7C+FinOps" alt="AWS EKS, Terraform, Argo CD, GitOps, Observability, FinOps" />
 
@@ -93,4 +93,4 @@
 | 교육 | kt cloud 클라우드 인프라 과정 3회차 수료 | 2026.03 ~ 2026.10 |
 | 준비 중 | CKA | 2026.12 시험 예정 |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="footer" />
