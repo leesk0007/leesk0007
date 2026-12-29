@@ -76,17 +76,9 @@
 
 <div align="center">
 
-<img src="assets/neofetch.svg" width="860" alt="leesk0007@infra profile card" />
-
 <img src="https://streak-stats.demolab.com?user=leesk0007&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leesk0007/leesk0007/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leesk0007/leesk0007/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/leesk0007/leesk0007/output/github-contribution-grid-snake.svg" width="860" alt="GitHub contribution snake" />
-</picture>
-
-<img src="./profile-3d-contrib/profile-night-view.svg" width="860" alt="3D contribution graph" />
+<img src="https://gitty-widget.vercel.app/api/widget?username=leesk0007" alt="Gitty" height="165" />
 
 </div>
 
