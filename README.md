@@ -77,8 +77,7 @@
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=leesk0007&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-
-<img src="https://gitty-widget.vercel.app/api/widget?username=leesk0007" alt="Gitty" height="165" />
+<img src="output/bonsai-growth.gif" height="165" alt="Git Bonsai" />
 
 </div>
 
