@@ -76,8 +76,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=leesk0007&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-<img src="output/bonsai-growth.gif" height="165" alt="Git Bonsai" />
+<img src="output/bonsai-growth.gif" height="220" alt="Git Bonsai" />
 
 </div>
 
