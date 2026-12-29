@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Lee Seonggyu, Cloud Infrastructure and DevOps Engineer" />
+<img src="assets/banner.svg" width="100%" alt="Lee Seonggyu, Infrastructure Engineer" />
 
 [![Email](https://img.shields.io/badge/Email-leesk000107%40naver.com-2f81f7?style=flat-square&logo=naver&logoColor=white)](mailto:leesk000107@naver.com)
 [![GitHub](https://img.shields.io/badge/GitHub-leesk0007-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/leesk0007)
@@ -9,7 +9,7 @@
 
 ## 소개
 
-한성대학교 컴퓨터공학부 4학년이고 2027년 2월에 졸업합니다. 클라우드 인프라와 DevOps, 플랫폼 엔지니어를 목표로 AWS EKS 인프라를 Terraform으로 코드화하고 Argo CD GitOps로 배포하는 작업을 해 왔습니다. 장애가 난 뒤에 고치는 운영보다 지표와 비용을 먼저 보고 판단하는 운영을 지향합니다. 지금은 CKA 취득을 준비하면서 MAK/MGPZZ 운영을 이어가고 있습니다.
+한성대학교 컴퓨터공학부 4학년이고 2027년 2월에 졸업합니다. 하드웨어와 네트워크, 리눅스부터 모니터링, 클라우드와 데브옵스까지 인프라 전반에 관심이 있습니다. 장애가 난 뒤에 고치는 운영보다 지표를 먼저 보고 판단하는 운영을 지향합니다.
 
 ## 기술 스택
 
@@ -86,9 +86,11 @@
 | 구분 | 내용 | 시기 |
 | :--- | :--- | :--- |
 | 자격 | 정보처리기사 | 2026.06 |
-| 수상 | AI 데이터 크리에이터 캠프 대학부 장려상, 과학기술정보통신부와 한국지능정보사회진흥원 주관 | 2026 |
+| 자격 | 1급 소방안전관리자 | 2020.11 |
+| 수상 | 2026 데이터+AI 크리에이터 캠프 대학부 장려상, 과학기술정보통신부와 한국지능정보사회진흥원 주관 | 2026 |
 | 수상 | 한성대학교 SW중심대학 페스티벌 장려상 | 2025.11 |
 | 교육 | kt cloud 클라우드 인프라 과정 3회차 수료 | 2026.03 ~ 2026.10 |
-| 준비 중 | CKA | 2026.12 시험 예정 |
+| 어학 | TOEIC Speaking IM3 130점 | 2026.11 |
+| 준비 중 | CKA | 2027.01 응시 예정 |
 
 <img src="assets/footer.svg" width="100%" alt="footer" />
