@@ -72,14 +72,6 @@
 
 [저장소](https://github.com/leesk0007/p01_dream_team)
 
-## GitHub 활동
-
-<div align="center">
-
-<img src="output/bonsai-growth.gif" height="220" alt="Git Bonsai" />
-
-</div>
-
 ## 자격과 수상
 
 | 구분 | 내용 | 시기 |
@@ -91,5 +83,11 @@
 | 교육 | kt cloud 클라우드 인프라 과정 3회차 수료 | 2026.03 ~ 2026.10 |
 | 어학 | TOEIC Speaking IM3 130점 | 2026.11 |
 | 준비 중 | CKA | 2027.01 응시 예정 |
+
+<div align="center">
+
+<img src="output/bonsai-growth.gif" width="256" alt="Git Bonsai" />
+
+</div>
 
 <img src="assets/footer.svg" width="100%" alt="footer" />
